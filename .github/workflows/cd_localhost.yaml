@@ -1,0 +1,36 @@
+name: CD Localhost
+
+on:
+  workflow_run:
+    workflows: ["CI Semantic Versioning"]
+    types: [completed]
+    branches: [main]
+
+jobs:
+  deploy:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: self-hosted
+    steps:
+      - name: Pull latest code
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install dependencies
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -r requirements.txt
+      - name: Apply database migrations
+        working-directory: djangotutorial
+        run: ../.venv/bin/python manage.py migrate
+      - name: Kill previous instance
+        run: lsof -ti tcp:8000 | xargs kill -9 || true
+      - name: Launch new version in background
+        working-directory: djangotutorial
+        env:
+          RUNNER_TRACKING_ID: ""
+        run: nohup ../.venv/bin/python manage.py runserver 127.0.0.1:8000 --noreload > ../server.log 2>&1 &
+      - name: Health check
+        run: |
+          sleep 3
+          curl -sf http://127.0.0.1:8000/polls/ > /dev/null
+          echo "Deployed version $(cat VERSION) on http://127.0.0.1:8000"
