@@ -1,0 +1,3 @@
+[lint]
+# Django uses mutable class attributes by design (admin options, migrations)
+ignore = ["RUF012"]
