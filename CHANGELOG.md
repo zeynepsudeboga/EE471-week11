@@ -1,3 +1,10 @@
+## [2.1.1](https://github.com/zeynepsudeboga/EE471-week11/compare/v2.1.0...v2.1.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* update readme for deployment ([8e53803](https://github.com/zeynepsudeboga/EE471-week11/commit/8e538035ffe4cef0b8c6cb7cd5e451d13c00d3dd))
+
 # [2.1.0](https://github.com/zeynepsudeboga/EE471-week11/compare/v2.0.0...v2.1.0) (2026-12-07)
 
 
