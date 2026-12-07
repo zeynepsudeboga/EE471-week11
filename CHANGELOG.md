@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/zeynepsudeboga/EE471-week11/compare/v1.0.0...v1.0.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* Readme file changed fix. ([2192124](https://github.com/zeynepsudeboga/EE471-week11/commit/219212429ee0c1a64ebace514dca331adf22babf))
+
 # 1.0.0 (2026-12-07)
 
 
