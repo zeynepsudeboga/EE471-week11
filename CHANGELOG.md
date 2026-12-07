@@ -1,3 +1,15 @@
+# [2.0.0](https://github.com/zeynepsudeboga/EE471-week11/compare/v1.1.0...v2.0.0) (2026-12-07)
+
+
+* BREAKING CHANGE: Readme file changed major. ([2e9a424](https://github.com/zeynepsudeboga/EE471-week11/commit/2e9a4242fa4a270e69f5469fb6242ef0f93a6874))
+* Merge pull request [#3](https://github.com/zeynepsudeboga/EE471-week11/issues/3) from zeynepsudeboga/break/readme-file-changed ([ad4c620](https://github.com/zeynepsudeboga/EE471-week11/commit/ad4c620321ccc3eb3baedc4f2b39570f0b3b14a4))
+
+
+### BREAKING CHANGES
+
+* Readme file changed major.
+* Readme file changed major.
+
 # [1.1.0](https://github.com/zeynepsudeboga/EE471-week11/compare/v1.0.1...v1.1.0) (2026-12-07)
 
 
