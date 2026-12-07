@@ -1,3 +1,10 @@
+# [1.1.0](https://github.com/zeynepsudeboga/EE471-week11/compare/v1.0.1...v1.1.0) (2026-12-07)
+
+
+### Features
+
+* Readme file changed feature. ([fae07a8](https://github.com/zeynepsudeboga/EE471-week11/commit/fae07a812371edfa8ee2f02a588d75ea4f1ab2d0))
+
 ## [1.0.1](https://github.com/zeynepsudeboga/EE471-week11/compare/v1.0.0...v1.0.1) (2026-12-07)
 
 
