@@ -1,3 +1,10 @@
+# [2.1.0](https://github.com/zeynepsudeboga/EE471-week11/compare/v2.0.0...v2.1.0) (2026-12-07)
+
+
+### Features
+
+* add continuous deployment to localhost ([bb1b598](https://github.com/zeynepsudeboga/EE471-week11/commit/bb1b598d5fbf49472e5de8aed6bc7d5f3b398124))
+
 # [2.0.0](https://github.com/zeynepsudeboga/EE471-week11/compare/v1.1.0...v2.0.0) (2026-12-07)
 
 
