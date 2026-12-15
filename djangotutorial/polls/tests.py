@@ -96,3 +96,17 @@ class QuestionDetailViewTests(TestCase):
         past_question = create_question(question_text="Past Question.", days=-5)
         response = self.client.get(reverse("polls:detail", args=(past_question.id,)))
         self.assertContains(response, past_question.question_text)
+
+
+class HelloViewTests(TestCase):
+    def test_hello_with_name(self):
+        """GET /api/hello/?name=Ali returns greeting."""
+        response = self.client.get("/api/hello/?name=Ali")
+        self.assertEqual(response.status_code, 200)
+        self.assertJSONEqual(response.content, {"message": "Hello, Ali!"})
+
+    def test_hello_without_name(self):
+        """GET /api/hello/ without name returns 400 error."""
+        response = self.client.get("/api/hello/")
+        self.assertEqual(response.status_code, 400)
+        self.assertJSONEqual(response.content, {"error": "name is required"})
