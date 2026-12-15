@@ -9,7 +9,7 @@ from .models import Choice, Question
 
 
 def hello(request):
-    name = request.GET.get("name")
+    name = request.GET.get("name", "").strip()
     if not name:
         return JsonResponse({"error": "name is required"}, status=400)
     return JsonResponse({"message": f"Hello, {name}!"})

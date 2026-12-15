@@ -110,3 +110,15 @@ class HelloViewTests(TestCase):
         response = self.client.get("/api/hello/")
         self.assertEqual(response.status_code, 400)
         self.assertJSONEqual(response.content, {"error": "name is required"})
+
+    def test_hello_with_whitespace_only_name(self):
+        """GET /api/hello/?name=   returns 400 error (whitespace stripped)."""
+        response = self.client.get("/api/hello/?name=   ")
+        self.assertEqual(response.status_code, 400)
+        self.assertJSONEqual(response.content, {"error": "name is required"})
+
+    def test_hello_strips_whitespace(self):
+        """GET /api/hello/?name=  Ali  strips whitespace."""
+        response = self.client.get("/api/hello/?name=  Ali  ")
+        self.assertEqual(response.status_code, 200)
+        self.assertJSONEqual(response.content, {"message": "Hello, Ali!"})
